@@ -1,0 +1,6 @@
+# Linguist overrides - exclude non-code files from language stats
+*.csv linguist-vendored
+*.ttf linguist-vendored
+*.png linguist-vendored
+*.txt linguist-vendored
+*.md linguist-documentation
