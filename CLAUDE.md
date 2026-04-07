@@ -9,7 +9,7 @@ Antigravity Kit is an AI-powered design intelligence toolkit providing searchabl
 ## Search Command
 
 ```bash
-python3 src/ui-ux-pro-max/scripts/search.py "<query>" --domain <domain> [-n <max_results>]
+npx tsx src/ui-ux-pro-max/scripts/search.ts "<query>" --domain <domain> [-n <max_results>]
 ```
 
 **Domain search:**
@@ -23,7 +23,7 @@ python3 src/ui-ux-pro-max/scripts/search.py "<query>" --domain <domain> [-n <max
 
 **Stack search:**
 ```bash
-python3 src/ui-ux-pro-max/scripts/search.py "<query>" --stack <stack>
+npx tsx src/ui-ux-pro-max/scripts/search.ts "<query>" --stack <stack>
 ```
 Available stacks: `html-tailwind` (default), `react`, `nextjs`, `astro`, `vue`, `nuxtjs`, `nuxt-ui`, `svelte`, `swiftui`, `react-native`, `flutter`, `shadcn`, `jetpack-compose`
 
@@ -35,9 +35,9 @@ src/ui-ux-pro-max/                # Source of Truth
 │   ├── products.csv, styles.csv, colors.csv, typography.csv, ...
 │   └── stacks/                   # Stack-specific guidelines
 ├── scripts/
-│   ├── search.py                 # CLI entry point
-│   ├── core.py                   # BM25 + regex hybrid search engine
-│   └── design_system.py          # Design system generation
+│   ├── search.ts                 # CLI entry point
+│   ├── core.ts                   # BM25 + regex hybrid search engine
+│   └── design_system.ts          # Design system generation
 └── templates/
     ├── base/                     # Base templates (skill-content.md, quick-reference.md)
     └── platforms/                # Platform configs (claude.json, cursor.json, ...)
@@ -67,7 +67,7 @@ When modifying files:
 
 1. **Data & Scripts** - Edit in `src/ui-ux-pro-max/`:
    - `data/*.csv` and `data/stacks/*.csv`
-   - `scripts/*.py`
+   - `scripts/*.ts`
    - Changes automatically available via symlinks in `.claude/`, `.factory/`, `.shared/`
 
 2. **Templates** - Edit in `src/ui-ux-pro-max/templates/`:
@@ -86,7 +86,7 @@ When modifying files:
 
 ## Prerequisites
 
-Python 3.x (no external dependencies required)
+Node.js 18+ and `tsx` (`npx tsx` or `npm install -g tsx`)
 
 ## Git Workflow
 
